@@ -1,0 +1,13 @@
+{
+ "schema": 4,
+ "generation": "16.23-9c725a809ba599b5",
+ "version": "16.23",
+ "dataDate": "2026-12-07",
+ "syncedAt": "2026-12-09T12:00:56.861267+00:00",
+ "mirrorSyncedAt": "2026-12-09T20:55:57.248619+08:00",
+ "mirrorStats": {
+  "ok": 173,
+  "skip404": 0,
+  "failed": 0
+ }
+}

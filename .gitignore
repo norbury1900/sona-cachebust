@@ -1,0 +1,7 @@
+# 本地回滚快照，不需要进仓库
+*.bak*
+index.js.bak-*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
